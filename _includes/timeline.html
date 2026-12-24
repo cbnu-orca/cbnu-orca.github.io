@@ -1,0 +1,9 @@
+<dl class="timeline">
+{% assign date = "" %}
+{% for r in rows %}
+{% if r.date != date %}{% unless forloop.first %}</dd></div>{% endunless %}
+<div><dt>{{ r.date }}</dt><dd>{% assign date = r.date %}{% endif %}
+<p><b>{{ r.title }}</b>{% if r.detail %}<span>{{ r.detail }}</span>{% endif %}</p>
+{% if forloop.last %}</dd></div>{% endif %}
+{% endfor %}
+</dl>

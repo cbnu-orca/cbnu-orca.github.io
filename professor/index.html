@@ -1,0 +1,71 @@
+---
+layout: default
+permalink: /professor/
+title: "Seungsik Moon (문승식), Professor"
+description: "Seungsik Moon (문승식) is an Assistant Professor at Chungbuk National University working on baseband architectures, NPU architectures, and RISC-V core design."
+banner: professor
+heading: "Professor"
+---
+<div class="profile">
+  <div class="photo"><img src="/assets/img/professor.webp" alt="Seungsik Moon" width="527" height="703"></div>
+  <div>
+    <h2 class="name">Seungsik Moon, Ph.D. <span lang="ko">문승식</span></h2>
+    <p class="role">Assistant Professor</p>
+    <p class="dept">Department of Electronics Engineering, Chungbuk National University<br><span lang="ko">충북대학교 전자공학과 조교수</span></p>
+    <dl class="facts">
+      <dt>E-mail</dt><dd>seungsik.moon[at]cbnu.ac.kr</dd>
+      <dt>Office</dt><dd>#512, Building E10, CBNU, Korea</dd>
+      <dt>Tel</dt><dd>043-261-3263</dd>
+      <dt>Publications</dt><dd><a href="https://scholar.google.com/citations?user=bfSGbNYAAAAJ&amp;hl=ko">Google Scholar</a></dd>
+    </dl>
+  </div>
+</div>
+<p class="bio">Seungsik Moon received the B.S., M.S., and Ph.D. degrees in Electrical Engineering from POSTECH, Pohang, Korea, under the supervision of Prof. Youngjoo Lee. He was a Researcher at the Artificial Intelligence Computing Research Laboratory, ETRI, before joining the Department of Electronics Engineering at Chungbuk National University in 2025, where he is currently an Assistant Professor. His research focuses on baseband architectures for next-generation communication, intelligent computing systems including NPU architectures, and RISC-V core design. He is a recipient of the IEEE Circuits and Systems Society (CASS) Pre-Doctoral Grant (2022), the Best Ph.D. Dissertation Award from POSTECH EE (2024), and the Distinguished Design Award at IEEE A-SSCC (2019).</p>
+
+<section>
+<h2>Research Interests</h2>
+<ul class="interests">
+  <li>Baseband architecture <span>Next-generation communication</span></li>
+  <li>Intelligent computing systems <span>NPU architecture, model optimization</span></li>
+  <li>RISC-V core architecture</li>
+  <li>ASIC/FPGA implementation</li>
+</ul>
+</section>
+
+<section>
+<h2>Experience</h2>
+{% assign rows = site.data.experience %}{% include timeline.html %}
+</section>
+
+<section>
+<h2>Education</h2>
+{% assign rows = site.data.education %}{% include timeline.html %}
+</section>
+
+<section>
+<h2>Awards and Honors</h2>
+{% assign rows = site.data.awards %}{% include timeline.html %}
+</section>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Seungsik Moon",
+ "alternateName": "문승식",
+ "jobTitle": "Assistant Professor",
+ "url": "https://cbnu-orca.github.io/professor/",
+ "image": "https://cbnu-orca.github.io/assets/img/professor.webp",
+ "worksFor": {
+  "@type": "CollegeOrUniversity",
+  "name": "Chungbuk National University",
+  "alternateName": "충북대학교"
+ },
+ "alumniOf": {
+  "@type": "CollegeOrUniversity",
+  "name": "POSTECH"
+ },
+ "sameAs": [
+  "https://scholar.google.com/citations?user=bfSGbNYAAAAJ"
+ ]
+}
+</script>

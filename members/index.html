@@ -1,0 +1,26 @@
+---
+layout: default
+permalink: /members/
+title: "Members"
+description: "Graduate students, undergraduate students, and alumni of ORCA Lab at Chungbuk National University."
+banner: members
+heading: "Members"
+---
+{% assign group = "" %}
+{% for m in site.data.members %}
+{% if m.group != group %}{% unless forloop.first %}</div></section>{% endunless %}
+<section>
+<h2>{{ m.group }}</h2>
+<div class="people">{% assign group = m.group %}{% endif %}
+<article class="person">
+  <div class="photo">{% if m.photo %}<img src="/assets/img/members/{{ m.photo }}" alt="{{ m.name }}" width="336" height="420">{% else %}{{ m.name | slice: 0 }}{% endif %}</div>
+  <div><h3>{{ m.name }}</h3><p class="interest">{{ m.interest }}</p><p class="course">{{ m.course }}</p><p class="email">{{ m.email }}</p></div>
+</article>
+{% if forloop.last %}</div></section>{% endif %}
+{% endfor %}
+<section>
+<h2>Alumni</h2>
+<ul class="alumni">
+{% for a in site.data.alumni %}<li>{{ a.name }} <span>({{ a.degree }})</span></li>
+{% endfor %}</ul>
+</section>

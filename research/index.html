@@ -1,0 +1,50 @@
+---
+layout: default
+permalink: /research/
+title: "Research"
+description: "Research at ORCA Lab: baseband architecture for 5G/6G, computing architecture for AI, and RISC-V core architecture and acceleration systems."
+banner: research
+heading: "Research"
+---
+<section>
+<h2>Baseband architecture for next-generation communication systems</h2>
+<div class="row">
+<div>
+<p class="keys">Massive MU-MIMO, intelligent reflecting surfaces</p>
+<p class="lede">We design baseband processors for 5G, 6G, and beyond.</p>
+<p class="body">Technologies such as massive MU-MIMO and intelligent reflecting surface (IRS) aided communication bring extreme computational complexity and tight latency limits. Through algorithm-hardware co-design, we develop cost-efficient algorithms and realize them in high-performance, low-latency hardware, bridging the gap between advanced communication theory and practical implementation.</p>
+</div>
+<figure><img src="/assets/img/chip.webp" alt="FPGA board and test board with a chip socket, next to a chip photo measuring 1.34 by 0.62 mm" width="1252" height="558"><figcaption>Chip prototype and test setup</figcaption></figure>
+</div>
+<div class="row even">
+<figure><img src="/assets/img/mimo.webp" alt="Base station serving several users, with precoding, user selection and power allocation in the baseband system" width="1260" height="642"><figcaption>Multi-user MIMO baseband system</figcaption></figure>
+<figure><img src="/assets/img/irs.webp" alt="Intelligent reflecting surface covering a dead zone, with its reflecting element array" width="1260" height="642"><figcaption>IRS-aided communication</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>Computing architecture for intelligent systems</h2>
+<div class="row">
+<div>
+<p class="keys">AI accelerators, model compression, memory interfaces</p>
+<p class="lede">We build low-power hardware that runs AI on constrained devices.</p>
+<p class="body">Our work covers novel arithmetic operators, optimization and compression of AI models, the memory bandwidth bottleneck, and efficient accelerator architectures. The goal is high-performance, low-power computing on resource-constrained platforms. We also extend these ideas to other domains, such as deep learning-based detectors for wireless signal processing.</p>
+</div>
+<figure><img src="/assets/img/demo.webp" alt="FPGA board running a CNN accelerator, connected to an ARM core board and a display" width="1280" height="712"><figcaption>CNN accelerator demo on FPGA</figcaption></figure>
+</div>
+<figure class="wide"><img src="/assets/img/patch.webp" alt="Comparison of patch memory layouts and data distribution over three cycles" width="1268" height="582"><figcaption>Memory access with the previous and proposed patch layouts</figcaption></figure>
+</section>
+
+<section>
+<h2>RISC-V core architecture and acceleration systems</h2>
+<div class="row">
+<div>
+<p class="keys">Vector extension, custom instructions, domain-specific processors</p>
+<p class="lede">We extend open RISC-V cores into flexible, high-performance accelerators.</p>
+<p class="body">The open and extensible RISC-V instruction set architecture (ISA) lets us build domain-specific processors that merge the flexibility of software with the efficiency of dedicated hardware. We optimize the core itself and explore vector extensions, customized instructions, and privileged instructions for computationally intensive applications.</p>
+<figure class="inset"><img src="/assets/img/latency.webp" alt="Bar chart of latency: 204, 18.2, 0.61 and 0.51 ms after each optimization" width="1250" height="518"><figcaption>Latency reduced from 204 ms to 0.51 ms</figcaption></figure>
+</div>
+<figure><img src="/assets/img/die.webp" alt="Chip photo labelled with eight vector cores, a control core, data memory and instruction memory" width="692" height="692"><figcaption>Fabricated processor with eight vector cores</figcaption></figure>
+</div>
+<figure class="wide"><img src="/assets/img/vector.webp" alt="Assembly program mapped onto vector load, eight vector cores and vector store" width="1240" height="392"><figcaption>Vector processing with custom RISC-V instructions</figcaption></figure>
+</section>

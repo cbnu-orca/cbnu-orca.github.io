@@ -1,0 +1,40 @@
+# Awards, newest first. Awards of the same year must stay together.
+
+- date: "2024"
+  title: "Best Ph.D. Dissertation Award"
+  detail: "POSTECH EE"
+
+- date: "2022"
+  title: "ETRI Award"
+  detail: "International SoC Design Conference (ISOCC)"
+
+- date: "2022"
+  title: "Pre-Doctoral Grant"
+  detail: "IEEE Circuits and Systems Society (CASS)"
+
+- date: "2021"
+  title: "Best Paper Award"
+  detail: "International SoC Design Conference (ISOCC)"
+
+- date: "2021"
+  title: "Best Paper Award"
+  detail: "Samsung-POSTECH Research Center"
+
+- date: "2021"
+  title: "POSTECHIAN Fellowship"
+
+- date: "2020"
+  title: "Best MS Thesis Award"
+  detail: "POSTECH EE"
+
+- date: "2019"
+  title: "Distinguished Design Award"
+  detail: "IEEE Asian Solid-State Circuits Conference (A-SSCC)"
+
+- date: "2019"
+  title: "Encouragement Award (장려상)"
+  detail: "25th Samsung Humantech Paper Award"
+
+- date: "2018"
+  title: "Special Award (기업특별상)"
+  detail: "19th Korea Semiconductor Design Contest"

@@ -1,0 +1,52 @@
+# Current members. Copy one block to add a person.
+# photo: file name in assets/img/members (4:5 portrait). Leave it out to show initials.
+# People of the same group must stay next to each other.
+
+- group: "Graduate Students"
+  name: "Kyungtae Kim"
+  course: "M.S. course"
+  interest: "Wireless communication systems"
+  email: "kkt4032[at]cbnu.ac.kr"
+  photo: "kyungtae-kim.webp"
+
+- group: "Undergraduate Students"
+  name: "Seoleu Kim"
+  course: "Integrated B.S. and M.S. course"
+  interest: "RISC-V core architecture"
+  email: "saoleu03[at]cbnu.ac.kr"
+  photo: "seoleu-kim.webp"
+
+- group: "Undergraduate Students"
+  name: "Dohyeon Kim"
+  course: "Integrated B.S. and M.S. course"
+  interest: "Intelligent computing architecture"
+  email: "ehgu0729[at]cbnu.ac.kr"
+  photo: "dohyeon-kim.webp"
+
+- group: "Undergraduate Students"
+  name: "Seungmin Na"
+  course: "B.S. course"
+  interest: "RISC-V core architecture"
+  email: "augustin0124[at]cbnu.ac.kr"
+  photo: "seungmin-na.webp"
+
+- group: "Undergraduate Students"
+  name: "Hojin An"
+  course: "B.S. course"
+  interest: "RISC-V core architecture"
+  email: "2022038002[at]cbnu.ac.kr"
+  photo: "hojin-an.webp"
+
+- group: "Undergraduate Students"
+  name: "Dongjin Park"
+  course: "B.S. course"
+  interest: "Wireless communication systems"
+  email: "ehdwls8637[at]cbnu.ac.kr"
+  photo: "dongjin-park.webp"
+
+- group: "Undergraduate Students"
+  name: "Jaekyeong Yu"
+  course: "B.S. course"
+  interest: "Wireless communication systems"
+  email: "woud457[at]cbnu.ac.kr"
+  photo: "jaekyeong-yu.webp"

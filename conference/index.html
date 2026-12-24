@@ -1,0 +1,17 @@
+---
+layout: default
+permalink: /conference/
+title: "Conference Publications"
+description: "Conference papers by ORCA Lab (Prof. Seungsik Moon) on baseband processors, massive MIMO, AI accelerators, and RISC-V."
+banner: publication
+heading: "Conference"
+---
+<section>
+<h2>International Conference</h2>
+{% assign papers = site.data.conference | where: "type", "international" %}{% include papers.html %}
+</section>
+<section>
+<h2>Domestic Conference</h2>
+{% assign papers = site.data.conference | where: "type", "domestic" %}{% include papers.html %}
+</section>
+<p class="legend">* Corresponding author &nbsp;&nbsp; + Equal contribution</p>

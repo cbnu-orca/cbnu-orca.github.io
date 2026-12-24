@@ -1,0 +1,17 @@
+---
+layout: default
+permalink: /journal/
+title: "Journal Publications"
+description: "Journal papers by ORCA Lab (Prof. Seungsik Moon) on baseband processors, massive MIMO, AI accelerators, and RISC-V."
+banner: publication
+heading: "Journal"
+---
+<section>
+<h2>International Journal</h2>
+{% assign papers = site.data.journal | where: "type", "international" %}{% include papers.html %}
+</section>
+<section>
+<h2>Domestic Journal</h2>
+{% assign papers = site.data.journal | where: "type", "domestic" %}{% include papers.html %}
+</section>
+<p class="legend">* Corresponding author &nbsp;&nbsp; + Equal contribution</p>

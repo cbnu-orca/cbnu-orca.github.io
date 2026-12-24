@@ -1,0 +1,13 @@
+{% assign year = "" %}
+{% for p in papers %}
+{% if p.year != year %}{% unless forloop.first %}</div></section>{% endunless %}
+<section class="year">
+<h3{% if p.year == "Under Review" %} class="text"{% endif %}>{{ p.year }}</h3>
+<div>{% assign year = p.year %}{% endif %}
+<article class="paper">
+  <h4>{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% elsif p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h4>
+  {% if p.venue %}<p class="venue">{{ p.venue }}{% if p.note %} <span>({{ p.note }})</span>{% endif %}</p>{% endif %}
+  {% if p.authors %}<p class="authors">{% assign a = p.authors %}{% for n in site.data.lab_names %}{% assign bold = "<b>" | append: n | append: "</b>" %}{% assign a = a | replace: n, bold %}{% endfor %}{{ a }}</p>{% endif %}
+</article>
+{% if forloop.last %}</div></section>{% endif %}
+{% endfor %}

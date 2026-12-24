@@ -1,0 +1,14 @@
+- name: Home
+  url: /
+- name: Professor
+  url: /professor/
+- name: Members
+  url: /members/
+- name: Research
+  url: /research/
+- name: Journal
+  url: /journal/
+- name: Conference
+  url: /conference/
+- name: Contact
+  url: /contact/

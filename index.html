@@ -1,0 +1,81 @@
+---
+layout: default
+permalink: /
+title: "ORCA Lab"
+description: "ORCA Lab at Chungbuk National University designs algorithms and hardware for 5G/6G baseband, AI accelerators (NPU), and RISC-V processors. 충북대학교 전자공학과 ORCA 연구실, 지도교수 문승식."
+banner: home
+heading: "ORCA Lab"
+subheading: "Optimized & Reconfigurable Computing Architecture Laboratory"
+---
+<p class="lead">From algorithms to hardware, we bring efficient computing into the real world.</p>
+<div class="about">
+  <p>ORCA Lab (Optimized &amp; Reconfigurable Computing Architecture Laboratory) is a research group led by Prof. Seungsik Moon in the Department of Electronics Engineering at Chungbuk National University (CBNU), Cheongju, Korea. We design cost-efficient algorithms and optimized hardware architectures for next-generation wireless communication (5G/6G baseband), AI accelerators (NPU), and RISC-V processors, and implement them on ASIC and FPGA.</p>
+  <p lang="ko">ORCA 연구실(Optimized &amp; Reconfigurable Computing Architecture Laboratory)은 충북 청주에 위치한 충북대학교 전자공학과 소속 연구실(지도교수: 문승식)입니다. 5G/6G 등 차세대 통신을 위한 기저대역(baseband) 신호처리 아키텍처, NPU를 비롯한 AI 반도체 및 하드웨어 가속기, RISC-V 프로세서 설계를 연구합니다. 알고리즘과 하드웨어를 함께 최적화하는 상호최적화(co-design) 방식으로 경량 알고리즘을 설계하고, 이를 ASIC/FPGA 기반 시스템반도체로 구현합니다.</p>
+</div>
+
+<section>
+<h2>Research Areas</h2>
+<div class="areas">
+  <figure><img src="/assets/img/area-baseband.webp" alt="Chip photo of a baseband processor prototype" width="622" height="466"><figcaption><b>Wireless Baseband</b><span>5G/6G signal processing</span></figcaption></figure>
+  <figure><img src="/assets/img/area-ai.webp" alt="FPGA board running a CNN accelerator" width="800" height="600"><figcaption><b>AI Accelerators</b><span>NPU and efficient AI computing</span></figcaption></figure>
+  <figure><img src="/assets/img/area-riscv.webp" alt="Chip photo of a processor with eight vector cores" width="692" height="519"><figcaption><b>RISC-V Processors</b><span>Vector and custom extensions</span></figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>Recent News</h2>
+{% for n in site.data.news %}
+<article class="item"><p class="date">{{ n.date }}</p><div><p class="en">{{ n.en }}</p><p class="ko" lang="ko">{{ n.ko }}</p></div></article>
+{% endfor %}
+</section>
+
+<section lang="ko">
+<h2>Join Us</h2>
+<div class="join">
+  <div>
+    <p class="call">열정 있는 석/박사 대학원생과 학부 인턴을 모집합니다.</p>
+    <p class="how">우리 연구실에 관심이 있는 학생은 CV와 간단한 소개를 아래 메일로 보내주시기 바랍니다.</p>
+    <p class="mail">seungsik.moon[at]cbnu.ac.kr</p>
+  </div>
+  <ul>
+    <li>석/박사 등록금 및 생활비 지원</li>
+    <li>SCI급 국제 학술지 및 국내외 학술대회 논문 작성 지원</li>
+    <li>국내외 학술대회 참석 기회</li>
+    <li>국가 연구과제 및 산학연 연구과제 참여 기회</li>
+    <li>경량 알고리즘 설계/최적화 및 시스템반도체 설계 능력 함양</li>
+  </ul>
+</div>
+</section>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ResearchOrganization",
+ "name": "ORCA Lab",
+ "alternateName": [
+  "Optimized & Reconfigurable Computing Architecture Laboratory",
+  "ORCA 연구실"
+ ],
+ "url": "https://cbnu-orca.github.io/",
+ "parentOrganization": {
+  "@type": "CollegeOrUniversity",
+  "name": "Chungbuk National University",
+  "alternateName": "충북대학교"
+ },
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Building E10, 1, Chungdae-ro, Seowon-gu",
+  "addressLocality": "Cheongju-si",
+  "addressRegion": "Chungcheongbuk-do",
+  "addressCountry": "KR"
+ },
+ "knowsAbout": [
+  "Baseband processor",
+  "Massive MIMO",
+  "NPU",
+  "AI accelerator",
+  "RISC-V",
+  "ASIC",
+  "FPGA"
+ ]
+}
+</script>
