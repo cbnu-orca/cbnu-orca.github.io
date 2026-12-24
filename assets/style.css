@@ -13,8 +13,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .top { position: sticky; top: 0; z-index: 10; background: var(--deep); color: #fff; }
 .top a:focus-visible, .menu:focus-visible { outline-color: #fff; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 1360px; min-height: 64px; margin: 0 auto; padding: 0 40px; }
-.brand { flex: none; color: #fff; font-size: 21px; font-weight: 600; text-decoration: none; white-space: nowrap; }
-.brand span { margin-left: 8px; font-size: 15px; font-weight: 400; color: #c6d2dc; }
+.brand { display: flex; align-items: center; flex: none; color: #fff; font-size: 21px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.brand img { width: auto; height: 42px; margin-right: 12px; }
+.brand span { margin-left: 10px; font-size: 15px; font-weight: 400; color: #c6d2dc; }
 nav { display: flex; gap: 28px; }
 nav a { padding: 6px 0; color: #dbe4eb; font-size: 16px; font-weight: 500; text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
 nav a:hover { color: #fff; }
@@ -142,9 +143,10 @@ figure.inset { margin-top: 36px; }
 }
 @media (max-width: 700px) {
   body { font-size: 16px; }
-  .bar { min-height: 56px; padding: 0 20px; }
+  .bar { gap: 0 10px; min-height: 56px; padding: 0 20px; }
   .brand { font-size: 19px; }
-  .brand span { margin-left: 5px; font-size: 13px; }
+  .brand img { height: 36px; margin-right: 9px; }
+  .brand span { margin-left: 7px; font-size: 13px; }
   main { padding: 36px 20px 64px; }
   footer { font-size: 14px; }
   footer div { padding: 26px 20px; }
@@ -191,4 +193,7 @@ figure.inset { margin-top: 36px; }
   .map { height: 280px; min-height: 0; }
   .lines > div { grid-template-columns: 78px 1fr; }
   .lines dt, .lines b { font-size: 16px; }
+}
+@media (max-width: 380px) {
+  .brand span { display: none; }
 }
